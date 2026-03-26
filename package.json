@@ -2,5 +2,8 @@
   "name": "bruttell-careers",
   "version": "1.0.0",
   "description": "Bruttell Roofing — Hiring Strategy & Careers Landing Page",
-  "private": true
+  "private": true,
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
 }
