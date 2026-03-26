@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Careers at Bruttell Roofing — Build Something That Lasts</title>
+  <meta name="description" content="Earn $55K–$75K+ as a commercial roofer in Metro Detroit. No degree needed. No experience required. Bruttell Roofing has been building careers for 40+ years.">
+  <meta property="og:title" content="Careers at Bruttell Roofing">
+  <meta property="og:description" content="Earn $55K–$75K+ installing commercial roof systems across Metro Detroit. We'll train you.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --navy: #1a2744;
+      --navy-light: #243352;
+      --orange: #e8723a;
+      --orange-hover: #d4622e;
+      --white: #ffffff;
+      --off-white: #f8f9fb;
+      --gray-100: #f1f3f7;
+      --gray-200: #e2e6ee;
+      --gray-400: #8b95a8;
+      --gray-600: #5a6478;
+      --gray-800: #2d3648;
+      --success: #10b981;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+      --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+      --shadow-lg: 0 8px 30px rgba(0,0,0,0.12);
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; color: var(--gray-800); line-height: 1.6; background: var(--white); -webkit-font-smoothing: antialiased; }
+
+    /* ===== NAV ===== */
+    .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(26,39,68,0.97); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .nav-inner { max-width: 1100px; margin: 0 auto; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
+    .nav-logo { color: var(--white); font-weight: 800; font-size: 18px; text-decoration: none; letter-spacing: -0.3px; }
+    .nav-logo span { color: var(--orange); }
+    .nav-cta { background: var(--orange); color: var(--white); padding: 10px 22px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; transition: background 0.2s; }
+    .nav-cta:hover { background: var(--orange-hover); }
+    .nav-phone { color: var(--gray-400); font-size: 14px; text-decoration: none; margin-right: 16px; }
+    .nav-phone:hover { color: var(--white); }
+    .nav-right { display: flex; align-items: center; }
+
+    /* ===== HERO ===== */
+    .hero { background: var(--navy); color: var(--white); padding: 140px 24px 80px; position: relative; overflow: hidden; }
+    .hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); }
+    .hero-inner { max-width: 800px; margin: 0 auto; position: relative; z-index: 1; text-align: center; }
+    .hero-badge { display: inline-block; background: rgba(232,114,58,0.15); border: 1px solid rgba(232,114,58,0.4); color: var(--orange); padding: 6px 16px; border-radius: 20px; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 24px; }
+    .hero h1 { font-size: clamp(32px, 5vw, 52px); font-weight: 900; line-height: 1.1; margin-bottom: 20px; letter-spacing: -1px; }
+    .hero h1 .highlight { color: var(--orange); }
+    .hero-sub { font-size: clamp(16px, 2.5vw, 20px); color: rgba(255,255,255,0.75); max-width: 600px; margin: 0 auto 36px; line-height: 1.6; }
+    .hero-stats { display: flex; justify-content: center; gap: 40px; margin-bottom: 40px; flex-wrap: wrap; }
+    .hero-stat { text-align: center; }
+    .hero-stat-number { font-size: 28px; font-weight: 800; color: var(--orange); }
+    .hero-stat-label { font-size: 13px; color: rgba(255,255,255,0.6); margin-top: 2px; }
+    .hero-ctas { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .btn-primary { display: inline-flex; align-items: center; gap: 8px; background: var(--orange); color: var(--white); padding: 16px 32px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 16px; transition: all 0.2s; box-shadow: 0 4px 14px rgba(232,114,58,0.4); }
+    .btn-primary:hover { background: var(--orange-hover); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(232,114,58,0.5); }
+    .btn-secondary { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.1); color: var(--white); padding: 16px 32px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 16px; border: 1px solid rgba(255,255,255,0.2); transition: all 0.2s; }
+    .btn-secondary:hover { background: rgba(255,255,255,0.15); }
+
+    /* ===== SECTIONS ===== */
+    .section { padding: 80px 24px; }
+    .section-inner { max-width: 1000px; margin: 0 auto; }
+    .section-label { display: inline-block; color: var(--orange); font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 12px; }
+    .section-title { font-size: clamp(26px, 3.5vw, 36px); font-weight: 800; color: var(--navy); line-height: 1.2; margin-bottom: 16px; letter-spacing: -0.5px; }
+    .section-desc { font-size: 17px; color: var(--gray-600); max-width: 620px; margin-bottom: 40px; }
+
+    /* ===== WHY BRUTTELL ===== */
+    .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .why-card { background: var(--white); border: 1px solid var(--gray-200); border-radius: 12px; padding: 28px 24px; transition: box-shadow 0.2s, border-color 0.2s; }
+    .why-card:hover { box-shadow: var(--shadow-md); border-color: var(--orange); }
+    .why-icon { width: 44px; height: 44px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 16px; }
+    .why-icon.money { background: rgba(232,114,58,0.12); }
+    .why-icon.training { background: rgba(16,185,129,0.12); }
+    .why-icon.stable { background: rgba(59,130,246,0.12); }
+    .why-icon.crew { background: rgba(139,92,246,0.12); }
+    .why-card h3 { font-size: 16px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+    .why-card p { font-size: 14px; color: var(--gray-600); line-height: 1.6; }
+
+    /* ===== WHAT YOU'LL DO ===== */
+    .work-section { background: var(--navy); color: var(--white); }
+    .work-section .section-label { color: var(--orange); }
+    .work-section .section-title { color: var(--white); }
+    .work-section .section-desc { color: rgba(255,255,255,0.7); }
+    .work-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .work-item { display: flex; align-items: flex-start; gap: 14px; padding: 20px; background: rgba(255,255,255,0.06); border-radius: 10px; border: 1px solid rgba(255,255,255,0.08); }
+    .work-check { color: var(--orange); font-size: 20px; font-weight: 700; flex-shrink: 0; margin-top: 2px; }
+    .work-item h4 { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+    .work-item p { font-size: 13px; color: rgba(255,255,255,0.6); }
+
+    /* ===== CAREER PATH ===== */
+    .path-track { display: flex; align-items: center; justify-content: center; gap: 0; flex-wrap: wrap; margin: 20px 0; }
+    .path-step { text-align: center; padding: 24px 20px; background: var(--white); border: 2px solid var(--gray-200); border-radius: 12px; min-width: 160px; position: relative; transition: all 0.2s; }
+    .path-step:hover { border-color: var(--orange); box-shadow: var(--shadow-md); }
+    .path-step.active { border-color: var(--orange); background: rgba(232,114,58,0.04); }
+    .path-number { font-size: 11px; font-weight: 700; color: var(--orange); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+    .path-role { font-size: 17px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+    .path-pay { font-size: 14px; color: var(--gray-600); }
+    .path-arrow { font-size: 24px; color: var(--gray-400); margin: 0 6px; flex-shrink: 0; }
+
+    /* ===== COLLEGE VS BRUTTELL ===== */
+    .compare-section { background: var(--off-white); }
+    .compare-table { width: 100%; max-width: 700px; margin: 0 auto; border-collapse: separate; border-spacing: 0; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow-md); }
+    .compare-table th { padding: 16px 24px; font-size: 14px; font-weight: 700; text-align: left; }
+    .compare-table th:first-child { background: var(--gray-100); color: var(--gray-600); width: 35%; }
+    .compare-table th.college { background: var(--gray-200); color: var(--gray-800); }
+    .compare-table th.bruttell { background: var(--orange); color: var(--white); }
+    .compare-table td { padding: 14px 24px; font-size: 14px; border-bottom: 1px solid var(--gray-200); }
+    .compare-table td:first-child { background: var(--white); color: var(--gray-600); font-weight: 500; }
+    .compare-table td.college { background: var(--white); }
+    .compare-table td.bruttell { background: rgba(232,114,58,0.04); font-weight: 600; color: var(--navy); }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table .negative { color: #dc2626; }
+    .compare-table .positive { color: var(--success); }
+
+    /* ===== APPLY ===== */
+    .apply-section { background: var(--navy); color: var(--white); padding: 80px 24px; }
+    .apply-inner { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+    .apply-left h2 { font-size: clamp(28px, 4vw, 38px); font-weight: 800; line-height: 1.2; margin-bottom: 16px; }
+    .apply-left h2 .highlight { color: var(--orange); }
+    .apply-left p { color: rgba(255,255,255,0.7); font-size: 16px; margin-bottom: 28px; }
+    .apply-phone { display: flex; align-items: center; gap: 14px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 20px; margin-bottom: 16px; }
+    .apply-phone-icon { width: 44px; height: 44px; background: var(--orange); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+    .apply-phone-text { font-size: 13px; color: rgba(255,255,255,0.6); }
+    .apply-phone-number { font-size: 22px; font-weight: 800; color: var(--white); }
+    .apply-phone-number a { color: var(--white); text-decoration: none; }
+    .apply-or { text-align: center; color: rgba(255,255,255,0.4); font-size: 13px; text-transform: uppercase; letter-spacing: 2px; margin: 8px 0; }
+
+    .apply-form { background: var(--white); border-radius: 14px; padding: 32px; box-shadow: var(--shadow-lg); }
+    .apply-form h3 { color: var(--navy); font-size: 18px; font-weight: 700; margin-bottom: 4px; }
+    .apply-form .form-sub { color: var(--gray-400); font-size: 13px; margin-bottom: 20px; }
+    .form-group { margin-bottom: 14px; }
+    .form-group label { display: block; font-size: 13px; font-weight: 600; color: var(--gray-800); margin-bottom: 5px; }
+    .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 11px 14px; border: 1.5px solid var(--gray-200); border-radius: 8px; font-size: 15px; font-family: inherit; transition: border-color 0.2s; background: var(--white); color: var(--gray-800); }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--orange); box-shadow: 0 0 0 3px rgba(232,114,58,0.1); }
+    .form-group select { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%238b95a8' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10z'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; cursor: pointer; }
+    .form-submit { width: 100%; padding: 14px; background: var(--orange); color: var(--white); border: none; border-radius: 8px; font-size: 16px; font-weight: 700; cursor: pointer; transition: background 0.2s; font-family: inherit; margin-top: 6px; }
+    .form-submit:hover { background: var(--orange-hover); }
+    .form-note { font-size: 11px; color: var(--gray-400); text-align: center; margin-top: 10px; }
+
+    /* ===== FOOTER ===== */
+    .footer { background: var(--gray-800); color: rgba(255,255,255,0.5); padding: 32px 24px; text-align: center; font-size: 13px; }
+    .footer a { color: rgba(255,255,255,0.7); text-decoration: none; }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+      .hero { padding: 120px 20px 60px; }
+      .hero-stats { gap: 24px; }
+      .section { padding: 60px 20px; }
+      .path-track { flex-direction: column; gap: 12px; }
+      .path-arrow { transform: rotate(90deg); margin: 0; }
+      .path-step { min-width: auto; width: 100%; max-width: 300px; }
+      .apply-inner { grid-template-columns: 1fr; gap: 40px; }
+      .nav-phone { display: none; }
+      .compare-table th, .compare-table td { padding: 10px 14px; font-size: 13px; }
+    }
+
+    /* ===== SUCCESS STATE ===== */
+    .form-success { display: none; text-align: center; padding: 40px 20px; }
+    .form-success.show { display: block; }
+    .form-success h3 { color: var(--success); font-size: 20px; margin-bottom: 8px; }
+    .form-success p { color: var(--gray-600); font-size: 14px; }
+    .form-fields.hidden { display: none; }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">Bruttell <span>Roofing</span></a>
+    <div class="nav-right">
+      <a href="tel:2485433040" class="nav-phone">(248) 543-3040</a>
+      <a href="#apply" class="nav-cta">Apply Now</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">Now Hiring — Metro Detroit</div>
+    <h1>Build Something<br>That Lasts —<br><span class="highlight">Including Your Career</span></h1>
+    <p class="hero-sub">Earn $55K–$75K+ installing premium commercial roof systems across Southeast Michigan. No college degree needed. No experience required. We'll train you.</p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-number">40+</div>
+        <div class="hero-stat-label">Years in Business</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-number">$55K–$75K+</div>
+        <div class="hero-stat-label">Earning Potential</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-number">$0</div>
+        <div class="hero-stat-label">Student Debt</div>
+      </div>
+    </div>
+    <div class="hero-ctas">
+      <a href="#apply" class="btn-primary">Apply Now &rarr;</a>
+      <a href="tel:2485433040" class="btn-secondary">Call (248) 543-3040</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY BRUTTELL -->
+<section class="section">
+  <div class="section-inner">
+    <div class="section-label">Why Bruttell</div>
+    <h2 class="section-title">This isn't just a job.<br>It's the start of something real.</h2>
+    <p class="section-desc">Bruttell Roofing has been in Metro Detroit for over 40 years. People who join our crew don't leave. Here's why.</p>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon money">$</div>
+        <h3>Real Money, Real Fast</h3>
+        <p>Start earning $55K–$75K+ within your first few years. No waiting 4 years for a degree. No student loans. Your paycheck starts on Day 1.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon training">+</div>
+        <h3>We'll Train You</h3>
+        <p>No experience? No problem. If you show up and want to learn, we'll teach you everything — EPDM, TPO, PVC, the full range of commercial systems.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon stable">&#9670;</div>
+        <h3>Year-Round Work</h3>
+        <p>Commercial roofing isn't seasonal. Hospitals, schools, office buildings, and warehouses need roofs year-round. Your paycheck doesn't take the winter off.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon crew">&#9733;</div>
+        <h3>A Crew That Has Your Back</h3>
+        <p>Our people stay. That's not a marketing line — it's how we operate. When you join Bruttell, you join a team that looks out for each other.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT YOU'LL DO -->
+<section class="section work-section">
+  <div class="section-inner">
+    <div class="section-label">What You'll Do</div>
+    <h2 class="section-title">Commercial roofing on real buildings.</h2>
+    <p class="section-desc">This isn't patching residential shingles. You'll work on major commercial projects across Southeast Michigan.</p>
+    <div class="work-list">
+      <div class="work-item">
+        <span class="work-check">&check;</span>
+        <div>
+          <h4>Premium Roof Systems</h4>
+          <p>Install Firestone, Duro-Last, and TPO systems on commercial buildings — the highest-quality materials in the industry.</p>
+        </div>
+      </div>
+      <div class="work-item">
+        <span class="work-check">&check;</span>
+        <div>
+          <h4>Real Projects, Real Impact</h4>
+          <p>Hospitals, schools, office parks, warehouses — buildings that your family drives past every day. You built that.</p>
+        </div>
+      </div>
+      <div class="work-item">
+        <span class="work-check">&check;</span>
+        <div>
+          <h4>Hands-On, Every Day</h4>
+          <p>No cubicle. No desk. You'll work with your hands, learn a real skill, and see the results of your work when you leave every day.</p>
+        </div>
+      </div>
+      <div class="work-item">
+        <span class="work-check">&check;</span>
+        <div>
+          <h4>Southeast Michigan</h4>
+          <p>Projects across Metro Detroit, Oakland County, and surrounding areas. You work close to home.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAREER PATH -->
+<section class="section">
+  <div class="section-inner" style="text-align: center;">
+    <div class="section-label">Your Career Path</div>
+    <h2 class="section-title">See the future from here.</h2>
+    <p class="section-desc" style="margin-left: auto; margin-right: auto;">At Bruttell, you don't just have a job — you have a path. Every person on our leadership team started exactly where you are now.</p>
+    <div class="path-track">
+      <div class="path-step active">
+        <div class="path-number">Year 1</div>
+        <div class="path-role">Apprentice</div>
+        <div class="path-pay">Learn the trade, get paid</div>
+      </div>
+      <span class="path-arrow">&rarr;</span>
+      <div class="path-step">
+        <div class="path-number">Years 2–4</div>
+        <div class="path-role">Journeyman</div>
+        <div class="path-pay">$55K–$65K</div>
+      </div>
+      <span class="path-arrow">&rarr;</span>
+      <div class="path-step">
+        <div class="path-number">Years 4–7</div>
+        <div class="path-role">Foreman</div>
+        <div class="path-pay">$65K–$80K+</div>
+      </div>
+      <span class="path-arrow">&rarr;</span>
+      <div class="path-step">
+        <div class="path-number">Years 7+</div>
+        <div class="path-role">Project Manager</div>
+        <div class="path-pay">$80K–$100K+</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COLLEGE VS BRUTTELL -->
+<section class="section compare-section">
+  <div class="section-inner" style="text-align: center;">
+    <div class="section-label">The Math</div>
+    <h2 class="section-title">4 years of debt vs. 4 years of earning.</h2>
+    <p class="section-desc" style="margin-left: auto; margin-right: auto;">A 4-year degree costs $100K+ and doesn't guarantee a job. At Bruttell, you earn from Day 1.</p>
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th></th>
+          <th class="college">4-Year College</th>
+          <th class="bruttell">Bruttell Roofing</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Year 1 Income</td>
+          <td class="college negative">-$25,000 (tuition)</td>
+          <td class="bruttell positive">+$45,000</td>
+        </tr>
+        <tr>
+          <td>After 4 Years</td>
+          <td class="college negative">-$100,000+ debt</td>
+          <td class="bruttell positive">$200K+ earned</td>
+        </tr>
+        <tr>
+          <td>Job Guarantee</td>
+          <td class="college">None</td>
+          <td class="bruttell positive">You're already working</td>
+        </tr>
+        <tr>
+          <td>Real-World Skills</td>
+          <td class="college">Varies</td>
+          <td class="bruttell positive">Certified trade skill</td>
+        </tr>
+        <tr>
+          <td>Demand for You</td>
+          <td class="college">Competitive</td>
+          <td class="bruttell positive">500K+ unfilled jobs</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- APPLY -->
+<section class="apply-section" id="apply">
+  <div class="apply-inner">
+    <div class="apply-left">
+      <h2>Ready to build<br><span class="highlight">your career?</span></h2>
+      <p>It takes 30 seconds to apply. Or just call us — we pick up the phone.</p>
+      <div class="apply-phone">
+        <div class="apply-phone-icon">&#9742;</div>
+        <div>
+          <div class="apply-phone-text">Call us directly</div>
+          <div class="apply-phone-number"><a href="tel:2485433040">(248) 543-3040</a></div>
+        </div>
+      </div>
+      <div class="apply-or">— or fill out the form —</div>
+      <div style="margin-top: 20px;">
+        <p style="color: rgba(255,255,255,0.5); font-size: 13px;">Bruttell Roofing<br>Oak Park, MI<br>Serving Metro Detroit for 40+ years</p>
+      </div>
+    </div>
+    <div class="apply-form">
+      <div class="form-fields" id="formFields">
+        <h3>Quick Application</h3>
+        <p class="form-sub">Takes less than 30 seconds. We'll call you back within 24 hours.</p>
+        <form id="applyForm" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label for="name">Your Name *</label>
+            <input type="text" id="name" name="name" required placeholder="First and last name">
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" required placeholder="(555) 555-5555">
+          </div>
+          <div class="form-group">
+            <label for="email">Email (optional)</label>
+            <input type="email" id="email" name="email" placeholder="you@email.com">
+          </div>
+          <div class="form-group">
+            <label for="experience">Roofing Experience</label>
+            <select id="experience" name="experience">
+              <option value="">Select one...</option>
+              <option value="none">No experience — ready to learn</option>
+              <option value="1-2">1–2 years</option>
+              <option value="3-5">3–5 years</option>
+              <option value="5+">5+ years</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Anything else? (optional)</label>
+            <textarea id="message" name="message" rows="2" placeholder="Tell us about yourself..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">Send My Application &rarr;</button>
+          <p class="form-note">No resume needed. We're looking for good people, not paperwork.</p>
+        </form>
+      </div>
+      <div class="form-success" id="formSuccess">
+        <h3>Application Received!</h3>
+        <p>We'll call you within 24 hours.<br>In the meantime, save our number: <strong>(248) 543-3040</strong></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>&copy; 2026 Bruttell Roofing &mdash; Oak Park, MI &bull; <a href="https://bruttellroofing.com" target="_blank">bruttellroofing.com</a> &bull; (248) 543-3040</p>
+</footer>
+
+<script>
+function handleSubmit(e) {
+  e.preventDefault();
+  // Collect form data
+  const formData = new FormData(e.target);
+  const data = Object.fromEntries(formData);
+
+  // In production, this would POST to a webhook, email service, or Google Form
+  // For now, log it and show success
+  console.log('Application submitted:', data);
+
+  // Show success message
+  document.getElementById('formFields').classList.add('hidden');
+  document.getElementById('formSuccess').classList.add('show');
+
+  // TODO: Wire up to email/webhook
+  // fetch('YOUR_WEBHOOK_URL', {
+  //   method: 'POST',
+  //   headers: { 'Content-Type': 'application/json' },
+  //   body: JSON.stringify(data)
+  // });
+}
+</script>
+
+</body>
+</html>
