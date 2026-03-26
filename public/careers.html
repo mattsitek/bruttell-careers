@@ -13,10 +13,10 @@
   <style>
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
     :root {
-      --navy: #1a2744;
-      --navy-light: #243352;
-      --orange: #e8723a;
-      --orange-hover: #d4622e;
+      --navy: #1a1a2e;
+      --navy-light: #24243e;
+      --orange: #2871cc;
+      --orange-hover: #1f5faf;
       --white: #ffffff;
       --off-white: #f8f9fb;
       --gray-100: #f1f3f7;
@@ -35,7 +35,7 @@
     /* ===== NAV ===== */
     .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(26,39,68,0.97); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(255,255,255,0.08); }
     .nav-inner { max-width: 1100px; margin: 0 auto; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
-    .nav-logo { color: var(--white); font-weight: 800; font-size: 18px; text-decoration: none; letter-spacing: -0.3px; }
+    .nav-logo { color: var(--white); font-weight: 800; font-size: 16px; text-decoration: none; letter-spacing: 1.5px; text-transform: uppercase; }
     .nav-logo span { color: var(--orange); }
     .nav-cta { background: var(--orange); color: var(--white); padding: 10px 22px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; transition: background 0.2s; }
     .nav-cta:hover { background: var(--orange-hover); }
@@ -47,7 +47,7 @@
     .hero { background: var(--navy); color: var(--white); padding: 140px 24px 80px; position: relative; overflow: hidden; }
     .hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); }
     .hero-inner { max-width: 800px; margin: 0 auto; position: relative; z-index: 1; text-align: center; }
-    .hero-badge { display: inline-block; background: rgba(232,114,58,0.15); border: 1px solid rgba(232,114,58,0.4); color: var(--orange); padding: 6px 16px; border-radius: 20px; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 24px; }
+    .hero-badge { display: inline-block; background: rgba(40,113,204,0.15); border: 1px solid rgba(40,113,204,0.4); color: var(--orange); padding: 6px 16px; border-radius: 20px; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 24px; }
     .hero h1 { font-size: clamp(32px, 5vw, 52px); font-weight: 900; line-height: 1.1; margin-bottom: 20px; letter-spacing: -1px; }
     .hero h1 .highlight { color: var(--orange); }
     .hero-sub { font-size: clamp(16px, 2.5vw, 20px); color: rgba(255,255,255,0.75); max-width: 600px; margin: 0 auto 36px; line-height: 1.6; }
@@ -56,8 +56,8 @@
     .hero-stat-number { font-size: 28px; font-weight: 800; color: var(--orange); }
     .hero-stat-label { font-size: 13px; color: rgba(255,255,255,0.6); margin-top: 2px; }
     .hero-ctas { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
-    .btn-primary { display: inline-flex; align-items: center; gap: 8px; background: var(--orange); color: var(--white); padding: 16px 32px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 16px; transition: all 0.2s; box-shadow: 0 4px 14px rgba(232,114,58,0.4); }
-    .btn-primary:hover { background: var(--orange-hover); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(232,114,58,0.5); }
+    .btn-primary { display: inline-flex; align-items: center; gap: 8px; background: var(--orange); color: var(--white); padding: 16px 32px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 16px; transition: all 0.2s; box-shadow: 0 4px 14px rgba(40,113,204,0.4); }
+    .btn-primary:hover { background: var(--orange-hover); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(40,113,204,0.5); }
     .btn-secondary { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.1); color: var(--white); padding: 16px 32px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 16px; border: 1px solid rgba(255,255,255,0.2); transition: all 0.2s; }
     .btn-secondary:hover { background: rgba(255,255,255,0.15); }
 
@@ -73,7 +73,7 @@
     .why-card { background: var(--white); border: 1px solid var(--gray-200); border-radius: 12px; padding: 28px 24px; transition: box-shadow 0.2s, border-color 0.2s; }
     .why-card:hover { box-shadow: var(--shadow-md); border-color: var(--orange); }
     .why-icon { width: 44px; height: 44px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 16px; }
-    .why-icon.money { background: rgba(232,114,58,0.12); }
+    .why-icon.money { background: rgba(40,113,204,0.15); }
     .why-icon.training { background: rgba(16,185,129,0.12); }
     .why-icon.stable { background: rgba(59,130,246,0.12); }
     .why-icon.crew { background: rgba(139,92,246,0.12); }
@@ -95,7 +95,7 @@
     .path-track { display: flex; align-items: center; justify-content: center; gap: 0; flex-wrap: wrap; margin: 20px 0; }
     .path-step { text-align: center; padding: 24px 20px; background: var(--white); border: 2px solid var(--gray-200); border-radius: 12px; min-width: 160px; position: relative; transition: all 0.2s; }
     .path-step:hover { border-color: var(--orange); box-shadow: var(--shadow-md); }
-    .path-step.active { border-color: var(--orange); background: rgba(232,114,58,0.04); }
+    .path-step.active { border-color: var(--orange); background: rgba(40,113,204,0.04); }
     .path-number { font-size: 11px; font-weight: 700; color: var(--orange); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
     .path-role { font-size: 17px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
     .path-pay { font-size: 14px; color: var(--gray-600); }
@@ -111,7 +111,7 @@
     .compare-table td { padding: 14px 24px; font-size: 14px; border-bottom: 1px solid var(--gray-200); }
     .compare-table td:first-child { background: var(--white); color: var(--gray-600); font-weight: 500; }
     .compare-table td.college { background: var(--white); }
-    .compare-table td.bruttell { background: rgba(232,114,58,0.04); font-weight: 600; color: var(--navy); }
+    .compare-table td.bruttell { background: rgba(40,113,204,0.04); font-weight: 600; color: var(--navy); }
     .compare-table tr:last-child td { border-bottom: none; }
     .compare-table .negative { color: #dc2626; }
     .compare-table .positive { color: var(--success); }
@@ -135,7 +135,7 @@
     .form-group { margin-bottom: 14px; }
     .form-group label { display: block; font-size: 13px; font-weight: 600; color: var(--gray-800); margin-bottom: 5px; }
     .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 11px 14px; border: 1.5px solid var(--gray-200); border-radius: 8px; font-size: 15px; font-family: inherit; transition: border-color 0.2s; background: var(--white); color: var(--gray-800); }
-    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--orange); box-shadow: 0 0 0 3px rgba(232,114,58,0.1); }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--orange); box-shadow: 0 0 0 3px rgba(40,113,204,0.1); }
     .form-group select { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%238b95a8' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10z'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; cursor: pointer; }
     .form-submit { width: 100%; padding: 14px; background: var(--orange); color: var(--white); border: none; border-radius: 8px; font-size: 16px; font-weight: 700; cursor: pointer; transition: background 0.2s; font-family: inherit; margin-top: 6px; }
     .form-submit:hover { background: var(--orange-hover); }
@@ -171,7 +171,7 @@
 <!-- NAV -->
 <nav class="nav">
   <div class="nav-inner">
-    <a href="/" class="nav-logo">Bruttell <span>Roofing</span></a>
+    <a href="https://bruttellroofing.com" class="nav-logo">BRUTTELL <span>ROOFING</span></a>
     <div class="nav-right">
       <a href="tel:2485433040" class="nav-phone">(248) 543-3040</a>
       <a href="#apply" class="nav-cta">Apply Now</a>
